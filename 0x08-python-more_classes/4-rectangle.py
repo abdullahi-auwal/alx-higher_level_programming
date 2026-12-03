@@ -11,8 +11,8 @@ class Rectangle:
             width (int): the rectangle width
             height (int): the rectangle height
         """
-        self.__width = width
-        self.__height = height
+        self.width = width
+        self.height = height
 
     def __str__(self):
         """Returns the class string representation.
@@ -21,11 +21,11 @@ class Rectangle:
             str: the string representation
         """
         rectangle_str = ""
-        if self.__height == 0 or self.__width == 0:
+        if self.height == 0 or self.width == 0:
             return rectangle_str
-        for i in range(self.__height):
-            rectangle_str += "#" * self.__width
-            if i < self.__height - 1:
+        for i in range(self.height):
+            rectangle_str += "#" * self.width
+            if i < self.height - 1:
                 rectangle_str += "\n"
         return rectangle_str
 
@@ -35,7 +35,7 @@ class Rectangle:
         Return:
             str: representation
         """
-        return f"Rectangle({self.__width}, {self.__height})"
+        return f"Rectangle({self.width}, {self.height})"
 
     @property
     def width(self):
@@ -69,7 +69,7 @@ class Rectangle:
         Returns:
             int: area of the rectangle
         """
-        return self.__height * self.__width
+        return self.height * self.width
 
     def perimeter(self):
         """Calculate the perimeter of the rectangle.
@@ -77,6 +77,6 @@ class Rectangle:
         Returns:
             int: perimeter of the rectangle
         """
-        if self.__width == 0 or self.__height == 0:
+        if self.width == 0 or self.height == 0:
             return 0
-        return (self.__width * 2) + (self.__height * 2)
+        return (self.width * 2) + (self.height * 2)

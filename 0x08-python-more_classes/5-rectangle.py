@@ -11,8 +11,8 @@ class Rectangle:
             width (int): the rectangle width
             height (int): the rectangle height
         """
-        self.__width = width
-        self.__height = height
+        self.width = width
+        self.height = height
 
     def __str__(self):
         """Returns the class string representation.

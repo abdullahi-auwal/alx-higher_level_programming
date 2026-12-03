@@ -11,8 +11,8 @@ class Rectangle:
             width (int): the rectangle width
             height (int): the rectangle height
         """
-        self.__width = width
-        self.__height = height
+        self.width = width
+        self.height = height
 
     def __str__(self):
         """Print the class string representation.
@@ -61,7 +61,7 @@ class Rectangle:
         Returns:
             int: area of the rectangle
         """
-        return self.__height * self.__width
+        return self.height * self.width
 
     def perimeter(self):
         """Calculate the perimeter of the rectangle.
@@ -69,6 +69,6 @@ class Rectangle:
         Returns:
             int: perimeter of the rectangle
         """
-        if self.__width == 0 or self.__height == 0:
+        if self.width == 0 or self.height == 0:
             return 0
-        return (self.__width * 2) + (self.__height * 2)
+        return (self.width * 2) + (self.__height * 2)
