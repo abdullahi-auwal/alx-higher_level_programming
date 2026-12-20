@@ -45,7 +45,7 @@ class Rectangle:
     def __del__(self):
         """Called after del."""
         Rectangle.number_of_instances -= 1
-        print("Bye rectangle...\n")
+        print("Bye rectangle...")
 
     @classmethod
     def square(cls, size=0):
