@@ -38,7 +38,7 @@ class Rectangle:
         return f"Rectangle({self.__width}, {self.__height})"
 
     def __del__(self):
-        print("Bye rectangle...\n")
+        print("Bye rectangle...")
 
     @property
     def width(self):
