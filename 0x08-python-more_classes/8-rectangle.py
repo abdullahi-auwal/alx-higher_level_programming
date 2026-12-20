@@ -24,7 +24,7 @@ class Rectangle:
         Returns:
             str: the string representation
         """
-        symbol = self.print_symbol
+        symbol = str(self.print_symbol)
         sketch = ""
         if self.__height == 0 or self.__width == 0:
             return sketch
